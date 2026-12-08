@@ -41,15 +41,15 @@
         <div class="container">
             <form class="row g-3 needs-validation" novalidate>
                 <div class="mb-3">
-                    <label for="name" class="form-label">Nom</label>
+                    <label for="name" class="form-label" name="nom" required>Nom</label>
                     <input type="text" class="form-control" id="name" placeholder="Entrez votre nom">
                 </div>
                 <div class="mb-3">
-                    <label for="email" class="form-label">Email</label>
+                    <label for="email" class="form-label" name="email" required>Email</label>
                     <input type="email" class="form-control" id="email" placeholder="Entrez votre email">
                 </div>
                 <div class="mb-3">
-                    <label for="message" class="form-label">Message</label>
+                    <label for="message" class="form-label" name="message" required>Message</label>
                     <textarea class="form-control" id="message" rows="3" placeholder="Entrez votre message"></textarea>
                 </div>
                 <button type="submit" class="btn btn-primary">Envoyer</button>
