@@ -10875,4 +10875,29 @@ textarea.form-control-lg {
   }
 }
 
+.timeline {
+  border-left: 1px solid rgb(0, 0, 0);
+  position: relative;
+  list-style: none;
+}
+
+.timeline .timeline-item {
+  position: relative;
+}
+
+.timeline .timeline-item:after {
+  position: absolute;
+  display: block;
+  top: 0;
+}
+
+.timeline .timeline-item:after {
+  background-color: hsl(0, 0%, 0%);
+  left: -38px;
+  border-radius: 50%;
+  height: 11px;
+  width: 11px;
+  content: "";
+}
+
 /*# sourceMappingURL=bootstrap.css.map */
