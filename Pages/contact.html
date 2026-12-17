@@ -46,17 +46,20 @@
             </div>
         </div>
         <div class="container">
-            <form action="send_email.php" method="post">
-                <label for="firstName">Prénom :</label>
-                <input type="text" id="firstName" name="firstName" required>
-                <br>
-                <label for="email">Adresse Email :</label>
-                <input type="email" id="email" name="email" required>
-                <br>
-                <label for="message">Message :</label>
-                <textarea id="message" name="message" required></textarea>
-                <br>
-                <input type="submit" value="Envoyer">
+            <form class="row g-3 needs-validation" action="mailto:baptiste.galeota@gmail.com" method="post" enctype="text/plain">
+                <div class="mb-3">
+                    <label for="email" class="form-label" name="email" required>Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Entrez votre email">
+                </div>
+                <div class="mb-3">
+                    <label for="objet" class="form-label" name="objet" required>Objet</label>
+                    <input type="text" class="form-control" id="objet" placeholder="Entrez l'objet de votre email">
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label" name="message" required>Message</label>
+                    <textarea class="form-control" id="message" rows="3" placeholder="Entrez votre message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
             </form>
         </div>
     </body>
